@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-03T05:19:19Z",
+  "checked_at": "2026-12-04T06:08:48Z",
   "state": "partial",
   "last_success_at": "2026-11-14T14:20:17Z",
-  "window_start": "2026-11-26T05:19:19Z",
-  "window_end": "2026-12-03T05:19:19Z",
+  "window_start": "2026-11-27T06:08:48Z",
+  "window_end": "2026-12-04T06:08:48Z",
   "window_days": 7,
   "buffer_km": 25,
   "boundary_file": "boundary.geojson",
@@ -15,10 +15,10 @@
     -0.21247450265285364
   ],
   "distance_method": "Jarak sferis terpendek ke batas SHP; radius bumi 6371.0088 km.",
-  "feature_count": 19,
+  "feature_count": 20,
   "inside_count": 0,
   "stale_count": 0,
-  "latest_detection_at": "2026-12-02T17:43:00Z",
+  "latest_detection_at": "2026-12-03T17:26:00Z",
   "sources": [
     {
       "id": "VIIRS_SNPP_NRT",
@@ -40,10 +40,10 @@
       "satellite": "NOAA-20",
       "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_SouthEast_Asia_7d.csv",
       "state": "ready",
-      "last_success_at": "2026-12-03T05:19:19Z",
-      "source_updated_at": "2026-12-03T04:43:29Z",
-      "latest_detection_at": "2026-12-02T20:16:00Z",
-      "regional_rows": 21097,
+      "last_success_at": "2026-12-04T06:08:48Z",
+      "source_updated_at": "2026-12-04T05:42:08Z",
+      "latest_detection_at": "2026-12-03T19:57:00Z",
+      "regional_rows": 15563,
       "feature_count": 7,
       "retained_count": 0,
       "error": null
@@ -54,11 +54,11 @@
       "satellite": "NOAA-21",
       "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_SouthEast_Asia_7d.csv",
       "state": "ready",
-      "last_success_at": "2026-12-03T05:19:19Z",
-      "source_updated_at": "2026-12-03T04:47:43Z",
-      "latest_detection_at": "2026-12-02T19:23:00Z",
-      "regional_rows": 19583,
-      "feature_count": 12,
+      "last_success_at": "2026-12-04T06:08:48Z",
+      "source_updated_at": "2026-12-04T05:44:21Z",
+      "latest_detection_at": "2026-12-04T02:42:00Z",
+      "regional_rows": 16171,
+      "feature_count": 13,
       "retained_count": 0,
       "error": null
     }
