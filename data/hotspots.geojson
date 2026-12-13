@@ -1,13 +1,13 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-13T01:20:00Z",
+  "generated_at": "2026-12-13T14:38:18Z",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-13T01:20:00Z",
+    "checked_at": "2026-12-13T14:38:18Z",
     "state": "partial",
     "last_success_at": "2026-11-14T14:20:17Z",
-    "window_start": "2026-12-06T01:20:00Z",
-    "window_end": "2026-12-13T01:20:00Z",
+    "window_start": "2026-12-06T14:38:18Z",
+    "window_end": "2026-12-13T14:38:18Z",
     "window_days": 7,
     "buffer_km": 25,
     "boundary_file": "boundary.geojson",
@@ -18,10 +18,10 @@
       -0.21247450265285364
     ],
     "distance_method": "Jarak sferis terpendek ke batas SHP; radius bumi 6371.0088 km.",
-    "feature_count": 14,
+    "feature_count": 28,
     "inside_count": 0,
     "stale_count": 0,
-    "latest_detection_at": "2026-12-12T17:56:00Z",
+    "latest_detection_at": "2026-12-13T05:54:00Z",
     "sources": [
       {
         "id": "VIIRS_SNPP_NRT",
@@ -43,11 +43,11 @@
         "satellite": "NOAA-20",
         "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_SouthEast_Asia_7d.csv",
         "state": "ready",
-        "last_success_at": "2026-12-13T01:20:00Z",
-        "source_updated_at": "2026-12-13T00:42:19Z",
-        "latest_detection_at": "2026-12-12T20:29:00Z",
-        "regional_rows": 14476,
-        "feature_count": 7,
+        "last_success_at": "2026-12-13T14:38:18Z",
+        "source_updated_at": "2026-12-13T13:42:07Z",
+        "latest_detection_at": "2026-12-13T07:43:00Z",
+        "regional_rows": 13693,
+        "feature_count": 20,
         "retained_count": 0,
         "error": null
       },
@@ -57,11 +57,11 @@
         "satellite": "NOAA-21",
         "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_SouthEast_Asia_7d.csv",
         "state": "ready",
-        "last_success_at": "2026-12-13T01:20:00Z",
-        "source_updated_at": "2026-12-13T00:44:40Z",
-        "latest_detection_at": "2026-12-12T19:34:00Z",
-        "regional_rows": 12770,
-        "feature_count": 7,
+        "last_success_at": "2026-12-13T14:38:18Z",
+        "source_updated_at": "2026-12-13T13:44:20Z",
+        "latest_detection_at": "2026-12-13T06:46:00Z",
+        "regional_rows": 12154,
+        "feature_count": 8,
         "retained_count": 0,
         "error": null
       }
@@ -71,6 +71,441 @@
     "source_documentation": "https://firms.modaps.eosdis.nasa.gov/active_fire/"
   },
   "features": [
+    {
+      "type": "Feature",
+      "id": "f295cdebde4c47d8a0c7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.26508,
+          -0.29588
+        ]
+      },
+      "properties": {
+        "id": "f295cdebde4c47d8a0c7",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.29588,
+        "longitude": 117.26508,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 6.44,
+        "brightness": 337.18,
+        "daynight": "D",
+        "scan_km": 0.44,
+        "track_km": 0.38,
+        "inside_aoi": false,
+        "distance_km": 16.901,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "c19523bc830f345ceb9e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.38741,
+          -0.3026
+        ]
+      },
+      "properties": {
+        "id": "c19523bc830f345ceb9e",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.3026,
+        "longitude": 117.38741,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 3.49,
+        "brightness": 337.45,
+        "daynight": "D",
+        "scan_km": 0.44,
+        "track_km": 0.39,
+        "inside_aoi": false,
+        "distance_km": 24.086,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "b72c0bdc0323c5bc84a9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1372,
+          -0.60864
+        ]
+      },
+      "properties": {
+        "id": "b72c0bdc0323c5bc84a9",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.60864,
+        "longitude": 117.1372,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 5.29,
+        "brightness": 340.03,
+        "daynight": "D",
+        "scan_km": 0.43,
+        "track_km": 0.38,
+        "inside_aoi": false,
+        "distance_km": 18.962,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "b70ae340558a28f3edb3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.38499,
+          -0.58493
+        ]
+      },
+      "properties": {
+        "id": "b70ae340558a28f3edb3",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.58493,
+        "longitude": 117.38499,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 2.32,
+        "brightness": 331.51,
+        "daynight": "D",
+        "scan_km": 0.44,
+        "track_km": 0.38,
+        "inside_aoi": false,
+        "distance_km": 23.05,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "a4080cca6d1f9b1fe4fd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.13103,
+          -0.6203
+        ]
+      },
+      "properties": {
+        "id": "a4080cca6d1f9b1fe4fd",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.6203,
+        "longitude": 117.13103,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 2.35,
+        "brightness": 335.2,
+        "daynight": "D",
+        "scan_km": 0.43,
+        "track_km": 0.38,
+        "inside_aoi": false,
+        "distance_km": 20.428,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "936b550710dcb712f513",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.13773,
+          -0.61213
+        ]
+      },
+      "properties": {
+        "id": "936b550710dcb712f513",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.61213,
+        "longitude": 117.13773,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 5.29,
+        "brightness": 345.14,
+        "daynight": "D",
+        "scan_km": 0.43,
+        "track_km": 0.38,
+        "inside_aoi": false,
+        "distance_km": 19.274,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "8ebd4cae5f6e5f7c9087",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.38688,
+          -0.29906
+        ]
+      },
+      "properties": {
+        "id": "8ebd4cae5f6e5f7c9087",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.29906,
+        "longitude": 117.38688,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 27.11,
+        "brightness": 346.44,
+        "daynight": "D",
+        "scan_km": 0.44,
+        "track_km": 0.39,
+        "inside_aoi": false,
+        "distance_km": 24.309,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "8b44ab814180d222096a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2043,
+          -0.34462
+        ]
+      },
+      "properties": {
+        "id": "8b44ab814180d222096a",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.34462,
+        "longitude": 117.2043,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 4.54,
+        "brightness": 335.53,
+        "daynight": "D",
+        "scan_km": 0.44,
+        "track_km": 0.38,
+        "inside_aoi": false,
+        "distance_km": 10.452,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "6677f7adc4a5bf0dd8ab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.20375,
+          -0.34111
+        ]
+      },
+      "properties": {
+        "id": "6677f7adc4a5bf0dd8ab",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.34111,
+        "longitude": 117.20375,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 5.97,
+        "brightness": 337.39,
+        "daynight": "D",
+        "scan_km": 0.44,
+        "track_km": 0.38,
+        "inside_aoi": false,
+        "distance_km": 10.846,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "64126e03b4c7f08c8f3b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.31986,
+          -0.3128
+        ]
+      },
+      "properties": {
+        "id": "64126e03b4c7f08c8f3b",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.3128,
+        "longitude": 117.31986,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 4.2,
+        "brightness": 335.41,
+        "daynight": "D",
+        "scan_km": 0.44,
+        "track_km": 0.38,
+        "inside_aoi": false,
+        "distance_km": 18.237,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2495f9965eeb3c3b10aa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.26114,
+          -0.29648
+        ]
+      },
+      "properties": {
+        "id": "2495f9965eeb3c3b10aa",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.29648,
+        "longitude": 117.26114,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 6.44,
+        "brightness": 330.19,
+        "daynight": "D",
+        "scan_km": 0.44,
+        "track_km": 0.38,
+        "inside_aoi": false,
+        "distance_km": 16.69,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "10d7e09032ab5a07703a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.15598,
+          -0.60218
+        ]
+      },
+      "properties": {
+        "id": "10d7e09032ab5a07703a",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.60218,
+        "longitude": 117.15598,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 2.82,
+        "brightness": 330.18,
+        "daynight": "D",
+        "scan_km": 0.43,
+        "track_km": 0.38,
+        "inside_aoi": false,
+        "distance_km": 17.384,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "10c0acfdc25b15e3d9ad",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.21051,
+          -0.27904
+        ]
+      },
+      "properties": {
+        "id": "10c0acfdc25b15e3d9ad",
+        "detected_at": "2026-12-13T05:54:00Z",
+        "latitude": -0.27904,
+        "longitude": 117.21051,
+        "confidence": "nominal",
+        "satellite": "NOAA-20",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA20_NRT",
+        "frp": 2.7,
+        "brightness": 330.4,
+        "daynight": "D",
+        "scan_km": 0.44,
+        "track_km": 0.38,
+        "inside_aoi": false,
+        "distance_km": 17.71,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "889494bdef7a5e58f5a0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.20308,
+          -0.33995
+        ]
+      },
+      "properties": {
+        "id": "889494bdef7a5e58f5a0",
+        "detected_at": "2026-12-13T04:55:00Z",
+        "latitude": -0.33995,
+        "longitude": 117.20308,
+        "confidence": "nominal",
+        "satellite": "NOAA-21",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA21_NRT",
+        "frp": 3.43,
+        "brightness": 332.67,
+        "daynight": "D",
+        "scan_km": 0.43,
+        "track_km": 0.62,
+        "inside_aoi": false,
+        "distance_km": 10.981,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "6154bc744c27af5a2a92",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.26193,
+          -0.47829
+        ]
+      },
+      "properties": {
+        "id": "6154bc744c27af5a2a92",
+        "detected_at": "2026-12-13T04:55:00Z",
+        "latitude": -0.47829,
+        "longitude": 117.26193,
+        "confidence": "nominal",
+        "satellite": "NOAA-21",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA21_NRT",
+        "frp": 3.04,
+        "brightness": 331.21,
+        "daynight": "D",
+        "scan_km": 0.43,
+        "track_km": 0.62,
+        "inside_aoi": false,
+        "distance_km": 5.094,
+        "stale": false
+      }
+    },
     {
       "type": "Feature",
       "id": "1dd3fa51a34c808ad7e0",
@@ -445,35 +880,6 @@
         "track_km": 0.46,
         "inside_aoi": false,
         "distance_km": 19.81,
-        "stale": false
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "74da12f8af69f37b6d3e",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          117.34168,
-          -0.49343
-        ]
-      },
-      "properties": {
-        "id": "74da12f8af69f37b6d3e",
-        "detected_at": "2026-12-06T05:29:00Z",
-        "latitude": -0.49343,
-        "longitude": 117.34168,
-        "confidence": "nominal",
-        "satellite": "NOAA-21",
-        "instrument": "VIIRS",
-        "source": "VIIRS_NOAA21_NRT",
-        "frp": 4.73,
-        "brightness": 339.74,
-        "daynight": "D",
-        "scan_km": 0.41,
-        "track_km": 0.37,
-        "inside_aoi": false,
-        "distance_km": 13.772,
         "stale": false
       }
     }
