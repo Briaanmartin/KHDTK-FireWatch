@@ -1,13 +1,13 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-19T19:10:50Z",
+  "generated_at": "2026-12-19T22:22:15Z",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-19T19:10:50Z",
+    "checked_at": "2026-12-19T22:22:15Z",
     "state": "partial",
     "last_success_at": "2026-11-14T14:20:17Z",
-    "window_start": "2026-12-12T19:10:50Z",
-    "window_end": "2026-12-19T19:10:50Z",
+    "window_start": "2026-12-12T22:22:15Z",
+    "window_end": "2026-12-19T22:22:15Z",
     "window_days": 7,
     "buffer_km": 25,
     "boundary_file": "boundary.geojson",
@@ -18,10 +18,10 @@
       -0.21247450265285364
     ],
     "distance_method": "Jarak sferis terpendek ke batas SHP; radius bumi 6371.0088 km.",
-    "feature_count": 79,
+    "feature_count": 80,
     "inside_count": 0,
     "stale_count": 0,
-    "latest_detection_at": "2026-12-18T17:43:00Z",
+    "latest_detection_at": "2026-12-19T17:26:00Z",
     "sources": [
       {
         "id": "VIIRS_SNPP_NRT",
@@ -43,10 +43,10 @@
         "satellite": "NOAA-20",
         "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_SouthEast_Asia_7d.csv",
         "state": "ready",
-        "last_success_at": "2026-12-19T19:10:50Z",
-        "source_updated_at": "2026-12-19T18:43:02Z",
-        "latest_detection_at": "2026-12-19T15:01:00Z",
-        "regional_rows": 10237,
+        "last_success_at": "2026-12-19T22:22:15Z",
+        "source_updated_at": "2026-12-19T21:42:51Z",
+        "latest_detection_at": "2026-12-19T18:23:00Z",
+        "regional_rows": 10451,
         "feature_count": 53,
         "retained_count": 0,
         "error": null
@@ -57,11 +57,11 @@
         "satellite": "NOAA-21",
         "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_SouthEast_Asia_7d.csv",
         "state": "ready",
-        "last_success_at": "2026-12-19T19:10:50Z",
-        "source_updated_at": "2026-12-19T18:45:53Z",
-        "latest_detection_at": "2026-12-19T15:45:00Z",
-        "regional_rows": 10331,
-        "feature_count": 26,
+        "last_success_at": "2026-12-19T22:22:15Z",
+        "source_updated_at": "2026-12-19T21:45:47Z",
+        "latest_detection_at": "2026-12-19T19:06:00Z",
+        "regional_rows": 10625,
+        "feature_count": 27,
         "retained_count": 0,
         "error": null
       }
@@ -71,6 +71,35 @@
     "source_documentation": "https://firms.modaps.eosdis.nasa.gov/active_fire/"
   },
   "features": [
+    {
+      "type": "Feature",
+      "id": "23bfc9ce245ac11027f7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.06165,
+          -0.5173
+        ]
+      },
+      "properties": {
+        "id": "23bfc9ce245ac11027f7",
+        "detected_at": "2026-12-19T17:26:00Z",
+        "latitude": -0.5173,
+        "longitude": 117.06165,
+        "confidence": "nominal",
+        "satellite": "NOAA-21",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA21_NRT",
+        "frp": 0.93,
+        "brightness": 305.41,
+        "daynight": "N",
+        "scan_km": 0.45,
+        "track_km": 0.39,
+        "inside_aoi": false,
+        "distance_km": 17.452,
+        "stale": false
+      }
+    },
     {
       "type": "Feature",
       "id": "f078f1e69c9d1a8d3d7d",
