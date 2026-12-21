@@ -1,13 +1,13 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-21T09:22:39Z",
+  "generated_at": "2026-12-21T19:18:05Z",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-21T09:22:39Z",
+    "checked_at": "2026-12-21T19:18:05Z",
     "state": "partial",
     "last_success_at": "2026-11-14T14:20:17Z",
-    "window_start": "2026-12-14T09:22:39Z",
-    "window_end": "2026-12-21T09:22:39Z",
+    "window_start": "2026-12-14T19:18:05Z",
+    "window_end": "2026-12-21T19:18:05Z",
     "window_days": 7,
     "buffer_km": 25,
     "boundary_file": "boundary.geojson",
@@ -18,7 +18,7 @@
       -0.21247450265285364
     ],
     "distance_method": "Jarak sferis terpendek ke batas SHP; radius bumi 6371.0088 km.",
-    "feature_count": 45,
+    "feature_count": 42,
     "inside_count": 0,
     "stale_count": 0,
     "latest_detection_at": "2026-12-19T17:26:00Z",
@@ -43,10 +43,10 @@
         "satellite": "NOAA-20",
         "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_SouthEast_Asia_7d.csv",
         "state": "ready",
-        "last_success_at": "2026-12-21T09:22:39Z",
-        "source_updated_at": "2026-12-21T08:41:53Z",
-        "latest_detection_at": "2026-12-19T19:57:00Z",
-        "regional_rows": 7641,
+        "last_success_at": "2026-12-21T19:18:05Z",
+        "source_updated_at": "2026-12-21T18:43:01Z",
+        "latest_detection_at": "2026-12-21T15:56:00Z",
+        "regional_rows": 10663,
         "feature_count": 27,
         "retained_count": 0,
         "error": null
@@ -57,11 +57,11 @@
         "satellite": "NOAA-21",
         "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_SouthEast_Asia_7d.csv",
         "state": "ready",
-        "last_success_at": "2026-12-21T09:22:39Z",
-        "source_updated_at": "2026-12-21T08:44:29Z",
-        "latest_detection_at": "2026-12-20T20:23:00Z",
-        "regional_rows": 9393,
-        "feature_count": 18,
+        "last_success_at": "2026-12-21T19:18:05Z",
+        "source_updated_at": "2026-12-21T18:46:04Z",
+        "latest_detection_at": "2026-12-21T15:07:00Z",
+        "regional_rows": 10826,
+        "feature_count": 15,
         "retained_count": 0,
         "error": null
       }
@@ -1286,93 +1286,6 @@
         "track_km": 0.5,
         "inside_aoi": false,
         "distance_km": 18.862,
-        "stale": false
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "57d89193ee335c77e715",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          117.38157,
-          -0.35515
-        ]
-      },
-      "properties": {
-        "id": "57d89193ee335c77e715",
-        "detected_at": "2026-12-14T17:17:00Z",
-        "latitude": -0.35515,
-        "longitude": 117.38157,
-        "confidence": "nominal",
-        "satellite": "NOAA-21",
-        "instrument": "VIIRS",
-        "source": "VIIRS_NOAA21_NRT",
-        "frp": 2.97,
-        "brightness": 327.26,
-        "daynight": "N",
-        "scan_km": 0.52,
-        "track_km": 0.42,
-        "inside_aoi": false,
-        "distance_km": 20.073,
-        "stale": false
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "414a72024f9314657349",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          117.3801,
-          -0.35533
-        ]
-      },
-      "properties": {
-        "id": "414a72024f9314657349",
-        "detected_at": "2026-12-14T17:17:00Z",
-        "latitude": -0.35533,
-        "longitude": 117.3801,
-        "confidence": "nominal",
-        "satellite": "NOAA-21",
-        "instrument": "VIIRS",
-        "source": "VIIRS_NOAA21_NRT",
-        "frp": 4.7,
-        "brightness": 328.21,
-        "daynight": "N",
-        "scan_km": 0.52,
-        "track_km": 0.42,
-        "inside_aoi": false,
-        "distance_km": 19.923,
-        "stale": false
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "0082e714a6656d56ebcd",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          117.37692,
-          -0.35441
-        ]
-      },
-      "properties": {
-        "id": "0082e714a6656d56ebcd",
-        "detected_at": "2026-12-14T17:17:00Z",
-        "latitude": -0.35441,
-        "longitude": 117.37692,
-        "confidence": "nominal",
-        "satellite": "NOAA-21",
-        "instrument": "VIIRS",
-        "source": "VIIRS_NOAA21_NRT",
-        "frp": 2.14,
-        "brightness": 300.43,
-        "daynight": "N",
-        "scan_km": 0.52,
-        "track_km": 0.42,
-        "inside_aoi": false,
-        "distance_km": 19.674,
         "stale": false
       }
     }
