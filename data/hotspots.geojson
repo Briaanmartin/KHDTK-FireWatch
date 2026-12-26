@@ -1,13 +1,13 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-26T01:24:15Z",
+  "generated_at": "2026-12-26T08:49:45Z",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-26T01:24:15Z",
+    "checked_at": "2026-12-26T08:49:45Z",
     "state": "partial",
     "last_success_at": "2026-11-14T14:20:17Z",
-    "window_start": "2026-12-19T01:24:15Z",
-    "window_end": "2026-12-26T01:24:15Z",
+    "window_start": "2026-12-19T08:49:45Z",
+    "window_end": "2026-12-26T08:49:45Z",
     "window_days": 7,
     "buffer_km": 25,
     "boundary_file": "boundary.geojson",
@@ -18,10 +18,10 @@
       -0.21247450265285364
     ],
     "distance_method": "Jarak sferis terpendek ke batas SHP; radius bumi 6371.0088 km.",
-    "feature_count": 6,
+    "feature_count": 8,
     "inside_count": 0,
     "stale_count": 0,
-    "latest_detection_at": "2026-12-25T17:11:00Z",
+    "latest_detection_at": "2026-12-26T05:52:00Z",
     "sources": [
       {
         "id": "VIIRS_SNPP_NRT",
@@ -43,10 +43,10 @@
         "satellite": "NOAA-20",
         "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_SouthEast_Asia_7d.csv",
         "state": "ready",
-        "last_success_at": "2026-12-26T01:24:15Z",
-        "source_updated_at": "2026-12-26T00:42:09Z",
-        "latest_detection_at": "2026-12-25T19:46:00Z",
-        "regional_rows": 11151,
+        "last_success_at": "2026-12-26T08:49:45Z",
+        "source_updated_at": "2026-12-26T08:41:53Z",
+        "latest_detection_at": "2026-12-26T05:18:00Z",
+        "regional_rows": 10173,
         "feature_count": 2,
         "retained_count": 0,
         "error": null
@@ -57,11 +57,11 @@
         "satellite": "NOAA-21",
         "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_SouthEast_Asia_7d.csv",
         "state": "ready",
-        "last_success_at": "2026-12-26T01:24:15Z",
-        "source_updated_at": "2026-12-26T00:44:13Z",
-        "latest_detection_at": "2026-12-25T18:51:00Z",
-        "regional_rows": 11154,
-        "feature_count": 4,
+        "last_success_at": "2026-12-26T08:49:45Z",
+        "source_updated_at": "2026-12-26T08:43:50Z",
+        "latest_detection_at": "2026-12-26T06:01:00Z",
+        "regional_rows": 11975,
+        "feature_count": 6,
         "retained_count": 0,
         "error": null
       }
@@ -71,6 +71,64 @@
     "source_documentation": "https://firms.modaps.eosdis.nasa.gov/active_fire/"
   },
   "features": [
+    {
+      "type": "Feature",
+      "id": "71587b48e68c67fde3ef",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.23022,
+          -0.49921
+        ]
+      },
+      "properties": {
+        "id": "71587b48e68c67fde3ef",
+        "detected_at": "2026-12-26T05:52:00Z",
+        "latitude": -0.49921,
+        "longitude": 117.23022,
+        "confidence": "nominal",
+        "satellite": "NOAA-21",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA21_NRT",
+        "frp": 5.56,
+        "brightness": 336.07,
+        "daynight": "D",
+        "scan_km": 0.53,
+        "track_km": 0.42,
+        "inside_aoi": false,
+        "distance_km": 4.559,
+        "stale": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2f890db790dca268a892",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.35997,
+          -0.37087
+        ]
+      },
+      "properties": {
+        "id": "2f890db790dca268a892",
+        "detected_at": "2026-12-26T05:52:00Z",
+        "latitude": -0.37087,
+        "longitude": 117.35997,
+        "confidence": "nominal",
+        "satellite": "NOAA-21",
+        "instrument": "VIIRS",
+        "source": "VIIRS_NOAA21_NRT",
+        "frp": 4.4,
+        "brightness": 331.67,
+        "daynight": "D",
+        "scan_km": 0.54,
+        "track_km": 0.42,
+        "inside_aoi": false,
+        "distance_km": 17.117,
+        "stale": false
+      }
+    },
     {
       "type": "Feature",
       "id": "f5496f19902c7424c6b5",
