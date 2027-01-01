@@ -3,7 +3,7 @@
   "schema_version": 1,
   "year": 2027,
   "timezone": "Asia/Makassar",
-  "generated_at": "2027-01-01T12:58:51Z",
+  "generated_at": "2027-01-01T20:55:39Z",
   "boundary_sha256": "0f8a46ababa6f65d6842ac10bbad853592aa0e6e9b98b67be93c53d2fe859ca9",
   "features": [],
   "sources": [
@@ -20,7 +20,7 @@
       "coverage": [
         {
           "start": "2026-12-31T16:00:00Z",
-          "end": "2027-01-01T12:58:50Z",
+          "end": "2027-01-01T20:55:38Z",
           "kind": "nrt",
           "reference": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_SouthEast_Asia_7d.csv"
         }
@@ -33,7 +33,7 @@
       "coverage": [
         {
           "start": "2026-12-31T16:00:00Z",
-          "end": "2027-01-01T12:58:50Z",
+          "end": "2027-01-01T20:55:38Z",
           "kind": "nrt",
           "reference": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_SouthEast_Asia_7d.csv"
         }
